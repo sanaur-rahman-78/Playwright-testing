@@ -1,0 +1,5 @@
+1. How To push code on github
+Step: 1
+1. git add .
+2. git commit -m "Write anything message"
+3. git push
