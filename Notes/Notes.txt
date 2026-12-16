@@ -1,5 +1,15 @@
-1. How To push code on github
+1. How To push code on github:
+
 Step: 1
-1. git add .
-2. git commit -m "Write anything message"
-3. git push
+1. git status (File name will be show in red color)
+2. git add  .
+3. git status (File name will be show in green color)
+4. git commit -m "Write anything message"
+5. git push
+
+
+
+==> How to run test case for open the chrome:
+Command: npm test -- tests/my-firs-test-spec.js
+
+
