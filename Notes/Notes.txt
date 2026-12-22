@@ -9,7 +9,8 @@ Step: 1
 
 
 
-==> How to run test case for open the chrome:
-Command: npm test -- tests/my-firs-test-spec.js
+==> How to run any test case in Chrome:
+Command: npx playwright test tests/FILE_NAME.spec.js --project=google-chrome
+Example: npx playwright test tests/record1_demo.spec.js 
 
 
