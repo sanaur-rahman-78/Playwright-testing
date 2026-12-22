@@ -1,20 +1,19 @@
 exports.hello = function f1() {
-    return 'hello'
-}
+  return "hello";
+};
 exports.helloworld = function f2() {
-    return 'hello world'
-}
+  return "hello world";
+};
 
 function hello() {
-    console.log("Sanaur");
-
+  console.log("Sanaur");
 }
 
-hello()
-console.log(this.helloworld())
+hello();
+console.log(this.helloworld());
 
 function sumOfTwoNumber(num1, num2) {
-    console.log(`Sum of two number = ${num1 + num2}`)
+  console.log(`Sum of two number = ${num1 + num2}`);
 }
 sumOfTwoNumber(2, 2);
 sumOfTwoNumber(20, 40);
